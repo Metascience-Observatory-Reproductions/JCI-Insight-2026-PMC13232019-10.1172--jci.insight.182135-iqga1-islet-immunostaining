@@ -1,0 +1,320 @@
+{
+  "schema_version": "2.0",
+  "paper_id": "10.1172--jci.insight.182135",
+  "run_id": "r_rng_71c031155855a0d5",
+  "paper_metadata": {
+    "authors": "Chiara Maria Assunta Cefalo, Teresa Mezza, Giuseppe Quero, Sergio Alfieri, Donatella Lucchetti, Filomena Colella, Alessandro Sgambato, Wei-Jun Qian, Andrea Mari, Alfredo Pontecorvi, Andrea Giaccari, Rohit N. Kulkarni",
+    "journal": "JCI Insight",
+    "year": 2026,
+    "doi": "10.1172/jci.insight.182135",
+    "journal_normalized": "JCI Insight",
+    "authors_list": [
+      {
+        "given": "Chiara Maria Assunta",
+        "family": "Cefalo",
+        "full": "Chiara Maria Assunta Cefalo"
+      },
+      {
+        "given": "Teresa",
+        "family": "Mezza",
+        "full": "Teresa Mezza"
+      },
+      {
+        "given": "Giuseppe",
+        "family": "Quero",
+        "full": "Giuseppe Quero"
+      },
+      {
+        "given": "Sergio",
+        "family": "Alfieri",
+        "full": "Sergio Alfieri"
+      },
+      {
+        "given": "Donatella",
+        "family": "Lucchetti",
+        "full": "Donatella Lucchetti"
+      },
+      {
+        "given": "Filomena",
+        "family": "Colella",
+        "full": "Filomena Colella"
+      },
+      {
+        "given": "Alessandro",
+        "family": "Sgambato",
+        "full": "Alessandro Sgambato"
+      },
+      {
+        "given": "Wei-Jun",
+        "family": "Qian",
+        "full": "Wei-Jun Qian"
+      },
+      {
+        "given": "Andrea",
+        "family": "Mari",
+        "full": "Andrea Mari"
+      },
+      {
+        "given": "Alfredo",
+        "family": "Pontecorvi",
+        "full": "Alfredo Pontecorvi"
+      },
+      {
+        "given": "Andrea",
+        "family": "Giaccari",
+        "full": "Andrea Giaccari"
+      },
+      {
+        "given": "Rohit N.",
+        "family": "Kulkarni",
+        "full": "Rohit N. Kulkarni"
+      }
+    ],
+    "metadata_status": "offline"
+  },
+  "findings": [
+    {
+      "slug": "rng_s_jciinsight_11_182135_s12_figure_4_numpy_pcg64_42",
+      "producer": "rng_track",
+      "technique": "no_tool_exists",
+      "computed_by": "deterministic_track",
+      "title": "jciinsight-11-182135-s124.xlsx sheet figure 4, columns 'Graph_J_IGT', 'Graph_I_NGT', 'Gra…",
+      "description": "jciinsight-11-182135-s124.xlsx sheet figure 4, columns 'Graph_J_IGT', 'Graph_I_NGT', 'Graph_J_NGT': 38 values in 3 block(s) equal, point for point, in the order the values are stored, an affine image of the draws a NumPy generator emits after np.random.default_rng(42) (largest residual 2.6e-16 of the value range; a chance match this close is expected about 10^-33 times across the whole search). An innocent explanation exists when the figure shows simulated or illustrative data: check whether the paper says so before reading it as measured data.",
+      "location": "jciinsight-11-182135-s124.xlsx sheet figure 4, columns 'Graph_J_IGT', 'Graph_I_NGT', 'Graph_J_NGT', cells D2:D15",
+      "outcome": "problem",
+      "provisional_severity": 2,
+      "severity_is_provisional": true,
+      "impossible": false,
+      "quarantined": true,
+      "quarantine_reason": "rngdetect: a new deterministic detector. A match shows that these values equal the output of a seeded random-number generator; it does not show that the paper presents them as measured data (simulation and illustration figures are legitimate). Synthetic benchmark 18/18, but precision on real papers is not yet measured, so read the figure and its caption before treating this as evidence.",
+      "inputs": {
+        "file": "jciinsight-11-182135-s124.xlsx",
+        "page": null,
+        "generator": "numpy_pcg64:normal",
+        "seed": 42,
+        "stream_position": 38,
+        "n_values": 38,
+        "n_blocks": 3,
+        "match_kind": "ordered",
+        "tier": 2,
+        "excess_bits": 108.6,
+        "log10_chance": -32.7,
+        "sheet": "figure 4",
+        "column": "Graph_J_IGT",
+        "cells": [
+          "D2:D15"
+        ],
+        "cells_exact": true
+      },
+      "reported": {
+        "observed_first_values": [
+          0.002997,
+          0.025918,
+          0.027358,
+          0.024248,
+          0.005467,
+          0.019416,
+          0.017622,
+          0.019207,
+          0.029349,
+          0.019283,
+          0.026358,
+          0.016859,
+          0.020301,
+          0.025618
+        ],
+        "units": "source coordinates"
+      },
+      "computed": {
+        "generated_first_values": [
+          0.002997,
+          0.025918,
+          0.027358,
+          0.024248,
+          0.005467,
+          0.019416,
+          0.017622,
+          0.019207,
+          0.029349,
+          0.019283,
+          0.026358,
+          0.016859,
+          0.020301,
+          0.025618
+        ],
+        "blocks": [
+          {
+            "tier": 2,
+            "kind": "ordered",
+            "generator": "numpy_pcg64:normal",
+            "seed": 42,
+            "offset": 38,
+            "n": 14,
+            "obs_start": 0,
+            "obs_end": 14,
+            "axis": "column",
+            "family": "Graph_J_IGT",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 2.6331273028760304e-16,
+            "excess_bits": 108.63409574663169,
+            "log10_chance": -32.702121371569056,
+            "loc": null,
+            "scale": null,
+            "a": 0.015808459509749833,
+            "b": 0.015538732539784151,
+            "max_abs_resid": 6.938893903907228e-18,
+            "tolerance": 1e-10,
+            "kit_block": "F1B1",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 0.0158084595,
+              "b": 0.0155387325,
+              "decimals": 10,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          },
+          {
+            "tier": 2,
+            "kind": "ordered",
+            "generator": "numpy_pcg64:normal",
+            "seed": 42,
+            "offset": 0,
+            "n": 12,
+            "obs_start": 0,
+            "obs_end": 12,
+            "axis": "column",
+            "family": "Graph_I_NGT",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 2.012783638345803e-16,
+            "excess_bits": 72.43301547292364,
+            "log10_chance": -21.804510333743288,
+            "loc": null,
+            "scale": null,
+            "a": 3.880141714438271,
+            "b": 0.5661980879109312,
+            "max_abs_resid": 8.881784197001252e-16,
+            "tolerance": 4.4126876584154625e-10,
+            "kit_block": "F1B2",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 3.8801417144,
+              "b": 0.5661980879,
+              "decimals": 10,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          },
+          {
+            "tier": 2,
+            "kind": "ordered",
+            "generator": "numpy_pcg64:normal",
+            "seed": 42,
+            "offset": 26,
+            "n": 12,
+            "obs_start": 0,
+            "obs_end": 12,
+            "axis": "column",
+            "family": "Graph_J_NGT",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 5.029119885138615e-16,
+            "excess_bits": 75.98631107803322,
+            "log10_chance": -22.87415889434227,
+            "loc": null,
+            "scale": null,
+            "a": 0.08379949827305269,
+            "b": 0.02529636730126725,
+            "max_abs_resid": 6.938893903907228e-17,
+            "tolerance": 1e-10,
+            "kit_block": "F1B3",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 0.0837994983,
+              "b": 0.0252963673,
+              "decimals": 10,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          }
+        ],
+        "n_blocks_not_listed": 0,
+        "replay": "# ---- numpy_pcg64, seed 42: 3 matched block(s) ----\nimport numpy as np\nrng = np.random.default_rng(42)\n# stream position 0: sheet figure 4 Graph_I_NGT axis column [family] obs[0:12] (source coordinate units; tier 2, n=12, max|resid|=8.88e-16)\nrng.normal(3.88014, 0.566198, 12)\n# stream position 26: sheet figure 4 Graph_J_NGT axis column [family] obs[0:12] (source coordinate units; tier 2, n=12, max|resid|=6.94e-17)  # 14 draw(s) of this stream consumed in between\nrng.normal(0.0837995, 0.0252964, 12)\n# stream position 38: sheet figure 4 Graph_J_IGT axis column [family] obs[0:14] (source coordinate units; tier 2, n=14, max|resid|=6.94e-18)\nrng.normal(0.0158085, 0.0155387, 14)\n",
+        "replay_kit": {
+          "dir": "forensic_review_rng/replay",
+          "blocks": [
+            "F1B1",
+            "F1B2",
+            "F1B3"
+          ],
+          "all_reproduced": true,
+          "python": "38 of 38 claimed values reproduced.",
+          "r": null,
+          "octave": null,
+          "not_replayable": []
+        }
+      },
+      "anchors": [
+        {
+          "kind": "table_cell",
+          "file": "supplementary/jciinsight-11-182135-s124.xlsx",
+          "cells": [
+            "D2:D15"
+          ],
+          "label": "Graph_J_IGT",
+          "approximate": false,
+          "sheet": "figure 4"
+        },
+        {
+          "kind": "table_cell",
+          "file": "supplementary/jciinsight-11-182135-s124.xlsx",
+          "cells": [
+            "A2:A13"
+          ],
+          "label": "Graph_I_NGT",
+          "approximate": false,
+          "sheet": "figure 4"
+        },
+        {
+          "kind": "table_cell",
+          "file": "supplementary/jciinsight-11-182135-s124.xlsx",
+          "cells": [
+            "C2:C13"
+          ],
+          "label": "Graph_J_NGT",
+          "approximate": false,
+          "sheet": "figure 4"
+        }
+      ],
+      "notes": "Reproduce with: rngdetect screen 'jciinsight-11-182135-s124.xlsx' (rngdetect 0.1.0, code 3f0d7aa1d74ca016). The replay in `computed.replay` regenerates the matched values; `computed.blocks` lists every matched block. Matched cells are listed per block in `anchors` (file supplementary/jciinsight-11-182135-s124.xlsx, sheet 'figure 4').",
+      "reproduction_kind": "no_command_applies",
+      "finding_id": "f_34465350bed3560a",
+      "finding_id_hasher": "1",
+      "severity": 2
+    }
+  ],
+  "channels": {
+    "rng_track": {
+      "state": "ran",
+      "detail": "rngdetect 0.1.0 screened the article XML and 1 supplementary spreadsheet(s). 10.1172--jci.insight.182135.xml: 0 table(s) with cells, 0 numeric column(s)/row(s) of 8 or more values searched; jciinsight-11-182135-s124.xlsx: 870 numeric column(s)/row(s) searched"
+    }
+  },
+  "adjudication": {
+    "ran": false
+  },
+  "provenance": {
+    "pipeline_version": "rngdetect 0.1.0 (code 3f0d7aa1d74ca016)",
+    "analysed_at": "2026-11-13T21:59:18+00:00",
+    "analysed_at_source": "recorded",
+    "backend": "rngdetect"
+  },
+  "paper_title": "Proteomic analyses of human islets reveal potential markers of β cell dysfunction during prediabetes"
+}
