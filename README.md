@@ -13,6 +13,10 @@
 Cefalo CMA, Mezza T, Quero G, Alfieri S, Lucchetti D, Colella F, Sgambato A, Qian W-J, Mari A, Pontecorvi A, Giaccari A, Kulkarni RN. "Proteomic analyses of human islets reveal potential markers of β cell dysfunction during prediabetes". *JCI Insight* 2026;11(9):e182135.
 DOI: [10.1172/jci.insight.182135](https://doi.org/10.1172/jci.insight.182135) · Europe PMC: [PMC13232019](https://europepmc.org/article/PMC/PMC13232019)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table or Dataset
 
 The file is the paper's "Supporting data values" (`jciinsight-11-182135-s124.xlsx`), sheet `figure 4`: columns `Graph_I_NGT`, `Graph_I_IGT`, `Graph_J_NGT`, `Graph_J_IGT`, 12–14 values each (sheet rows 2–15), then three unlabelled rows: a mean (row 17), an SD (row 18) and p-values (row 19). They are typed numbers, not formulas. The transcription is `JCI-Insight-2026-PMC13232019-10.1172--jci.insight.182135-iqga1-islet-immunostaining.csv`.
@@ -186,7 +190,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding support). "This work is the result of NIH funding, in whole or in part, and is subject to the NIH Public Access Policy. Through acceptance of this federal funding, the NIH has been given a right to make the work publicly available in PubMed Central. NIH (R01DK67536, R01HD105947, and R01DK132900 to RNK). NIH (P30DK036836 to the Joslin Diabetes Research Center). Università Cattolica del Sacro Cuore (Fondi Ateneo Linea D.3.2 to TM). Ministero dell’Istruzione, dell’Università e della Ricerca (PRIN 2015373Z39_006 to TM). Ministero della Salute (GR-2018-12365577 to TM). Fondazione Diabete Ricerca (FODIRI-MSD 2014/2015 to CMAC). European Association for the Study of Diabetes (Albert Reynolds Travel Fellowship) to CMAC. Diabetes Wellness Research Foundation Chair to RNK."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
