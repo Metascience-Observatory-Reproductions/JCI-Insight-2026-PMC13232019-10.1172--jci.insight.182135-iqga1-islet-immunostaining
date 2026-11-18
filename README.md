@@ -96,7 +96,7 @@ Five significant digits; the full values are in `compare.csv` (`published`, `gen
 - **Why six `Graph_I_IGT` cells are lower.** The offsets are round and the published mean and SD rows include them. How the cells came to differ from the generated values is not shown by the file.
 - **The SDs.** They are not round, and the 0.04 and 0.02 ratios between columns are unexplained.
 - **Sheet `figure 3`.** Round NGT means and paired-test p-values suggest a similar construction; I found no generator and seed that reproduce it.
-- **Other sheets** (`figure 1`, `Figure 2`, `figure 5`, `figure 6`, `supplementary figures`). The original screen tested 870 sequences in this file and reported hits only in `figure 4` (`screen/original_run_meta.json`, `screen/original_findings.v2.json`); I did not look for derived relationships on them.
+- **Other sheets** (`figure 1`, `Figure 2`, `figure 5`, `figure 6`, `supplementary figures`). The original screen tested 870 sequences in this file and reported hits only in `figure 4` (the screen's run record, `screen/original_findings.v2.json`); I did not look for derived relationships on them.
 - **Direction.** The legend says "IQGA1 immunoreactivity appears higher in IGT islets compared with NGT islets", whereas the Results say "IQGA1 + was reduced in islets from the individual with IGT". The published columns have `Graph_I_IGT` lower than `Graph_I_NGT`.
 - **What the 12 and 14 rows are** (islets, fields, or cells) is not stated beyond "at least 10 islets per section".
 
